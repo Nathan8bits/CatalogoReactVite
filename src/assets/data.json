@@ -1,0 +1,40 @@
+[
+    {
+      "title": "Template Vendas Pro",
+      "img": "https://via.placeholder.com/600x350.png?text=Template+1",
+      "desc": "Landing pronta para lançamentos digitais, com seção de prova social e formulário de captura.",
+      "oldPrice": "R$ 199,90",
+      "newPrice": "R$ 79,90",
+      "link": "https://descomplicandosite.com/otavioadv/",
+      "whatsapp": "https://wa.me/5511999999999?text=Tenho%20interesse%20no%20Template%20Vendas%20Pro.%20Como%20funciona%3F"
+    },
+    {
+      "title": "Template Loja Minimalista",
+      "img": "https://via.placeholder.com/600x350.png?text=Template+2",
+      "desc": "E-commerce simples e direto ao ponto, com design moderno e responsivo.",
+      "oldPrice": "R$ 249,90",
+      "newPrice": "R$ 99,90",
+      "link": "https://example.com/demo2",
+      "whatsapp": "https://wa.me/5511999999999?text=Tenho%20interesse%20no%20Template%20Loja%20Minimalista.%20Como%20funciona%3F"
+    },
+    {
+      "title": "Template Restaurante Gourmet",
+      "img": "https://via.placeholder.com/600x350.png?text=Template+3",
+      "desc": "Site elegante para restaurantes, com cardápio online e reservas integradas.",
+      "oldPrice": "R$ 299,90",
+      "newPrice": "R$ 129,90",
+      "link": "https://example.com/demo3",
+      "whatsapp": "https://wa.me/5511999999999?text=Tenho%20interesse%20no%20Template%20Restaurante%20Gourmet.%20Como%20funciona%3F"
+    },
+    {
+      "title": "Template Portfólio Criativo",
+      "img": "https://via.placeholder.com/600x350.png?text=Template+4",
+      "desc": "Portfólio moderno para freelancers e agências, com foco em projetos e contato rápido.",
+      "oldPrice": "R$ 179,90",
+      "newPrice": "R$ 69,90",
+      "link": "https://example.com/demo4",
+      "whatsapp": "https://wa.me/5511999999999?text=Tenho%20interesse%20no%20Template%20Portf%C3%B3lio%20Criativo.%20Como%20funciona%3F"
+    }
+  ]
+  
+  

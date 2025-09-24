@@ -1,0 +1,94 @@
+.card {
+    background: #467bf6;
+    border-radius: 16px;
+    overflow: hidden;
+  
+    width: 100%;       /* ocupa toda a célula do grid */
+    max-width: 360px;  /* limite de largura razoável */
+    padding: 1rem;     /* espaço interno para não encostar a imagem nas bordas */
+    margin: 0 auto;    /* centraliza dentro da célula */
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .card:hover {
+    transform: translateY(-6px);
+  }
+  
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .card-img {
+    width: 100%;             /* imagem ocupa toda largura do card, respeitando padding */
+    max-width: 300px;        /* limite máximo de largura */
+    height: 200px;           /* altura fixa */
+    border-radius: 12px;
+    border: 2px solid #1e293b;
+    object-fit: cover;
+    background: #1e293b;
+    margin-bottom: 1rem;
+  }
+  
+  .card-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin: 0.5rem 0;
+    color: #f8fafc;
+  }
+  
+  .card-desc {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    margin-bottom: 1rem;
+  }
+  
+  .price {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    align-items: baseline;
+  }
+  
+  .price .old {
+    text-decoration: line-through;
+    color: #94a3b8;
+  }
+  
+  .price .new {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #22c55e;
+  }
+  
+  .btn-whatsapp {
+    display: inline-block;
+    padding: 0.7rem 1rem;
+    background: #25d366;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background 0.2s ease;
+  }
+  
+  .btn-whatsapp:hover {
+    background: #1ebe57;
+  }
+  
+
+  @media (max-width: 360px) {
+    .card {
+      margin: 0.5rem auto; /* reduz a margem para não quebrar layout */
+      padding: 0.5rem;     /* opcional: reduz padding interno também */
+    }
+  }
+  
